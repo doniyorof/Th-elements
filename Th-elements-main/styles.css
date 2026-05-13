@@ -1,0 +1,14 @@
+table, th, td {
+border:1px solid black;
+border-radius: 10px;
+  }
+  tr:hover{background-color: #477ca7;}
+td{
+text-align: center;
+}
+  tr:nth-child(even) {
+background-color: rgba(132, 223, 222, 0.795);
+}s
+th:nth-child(even),td:nth-child(even) {
+background-color: rgba(132, 223, 222, 0.795);
+}   
